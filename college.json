@@ -1,0 +1,519 @@
+{
+  "name": "Shreenivasa Engineering College (Autonomous)",
+  "directory": [
+    {
+      "team": "Leadership",
+      "source": "https://www.shreenivasaengineeringcollege.org/leadership/",
+      "members": [
+        [
+          "Prof. S. K. Elangovan",
+          "Honorable Chairman"
+        ],
+        [
+          "V. S. Revathi Elangovan",
+          "Chairman"
+        ],
+        [
+          "Mr. R. Ranjith Kumar",
+          "Director"
+        ],
+        [
+          "Mr. A. E. Srripathi",
+          "Special Officer"
+        ],
+        [
+          "Dr. P. Marimuthu",
+          "Principal"
+        ]
+      ]
+    },
+    {
+      "team": "Examinations",
+      "source": "https://www.shreenivasaengineeringcollege.org/team-members-coe/",
+      "members": [
+        [
+          "Dr. Sakthivel M",
+          "Controller of Examinations and Professor (MECH)"
+        ],
+        [
+          "Prof. Venkatesan V",
+          "Deputy Controller of Examinations and HOD (EEE)"
+        ],
+        [
+          "Mr. Krishnadevan R",
+          "Junior Assistant"
+        ],
+        [
+          "Mr. A. Gokul",
+          "Junior Assistant"
+        ]
+      ]
+    },
+    {
+      "team": "Placement and training",
+      "source": "https://www.shreenivasaengineeringcollege.org/placements/",
+      "members": [
+        [
+          "R. Saravanakumar",
+          "Soft Skill Trainer"
+        ],
+        [
+          "Mrs. M. Elakkiya",
+          "Aptitude Trainer"
+        ]
+      ]
+    },
+    {
+      "team": "Agricultural Engineering",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/agricultural-engineering1.pdf",
+      "members": [
+        [
+          "Mr. R. Johnson",
+          "Faculty"
+        ],
+        [
+          "Ms. P. Kalaiyarasi",
+          "Faculty"
+        ],
+        [
+          "Mr. S. Chithranjan",
+          "Faculty"
+        ],
+        [
+          "Mr. S. Magesh",
+          "Faculty"
+        ],
+        [
+          "Mrs. M. Vegumathi",
+          "Faculty"
+        ],
+        [
+          "Mrs. S. Parimala",
+          "Faculty"
+        ],
+        [
+          "Mrs. R. Karthika",
+          "Faculty"
+        ],
+        [
+          "K. Nandhini",
+          "Faculty"
+        ],
+        [
+          "P Vijay",
+          "Faculty"
+        ],
+        [
+          "Loganayagi U",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Artificial Intelligence and Data Science",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/ai-data-science.pdf",
+      "members": [
+        [
+          "Vetrivel S",
+          "Faculty"
+        ],
+        [
+          "Nandhini J",
+          "Faculty"
+        ],
+        [
+          "Priya R",
+          "Faculty"
+        ],
+        [
+          "Arunkumar P",
+          "Faculty"
+        ],
+        [
+          "Rathina Prabha R L",
+          "Faculty"
+        ],
+        [
+          "Saranya P",
+          "Faculty"
+        ],
+        [
+          "Revathi K",
+          "Faculty"
+        ],
+        [
+          "Sharmila A",
+          "Faculty"
+        ],
+        [
+          "Boopal S",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Information Technology",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/information-technology.pdf",
+      "members": [
+        [
+          "Mrs. Gayathri V",
+          "Faculty"
+        ],
+        [
+          "Ms. Sariga I",
+          "Faculty"
+        ],
+        [
+          "Ms. Bhavya N",
+          "Faculty"
+        ],
+        [
+          "Mrs. Indhu V",
+          "Faculty"
+        ],
+        [
+          "Mrs. Archana A",
+          "Faculty"
+        ],
+        [
+          "Mrs. Geetha M",
+          "Faculty"
+        ],
+        [
+          "Mr. Mani N",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Biomedical Engineering",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/biomedical-engineering.pdf",
+      "members": [
+        [
+          "Dr. R. Thiyagarajan",
+          "Faculty"
+        ],
+        [
+          "Mr. C. A. Akilan",
+          "Faculty"
+        ],
+        [
+          "Mrs. G. Bhuvaneshwari",
+          "Faculty"
+        ],
+        [
+          "Mr. C. Dhinesh Kumar",
+          "Faculty"
+        ],
+        [
+          "Mrs. S. Pradeepa",
+          "Faculty"
+        ],
+        [
+          "Mrs. S. Sangamithirai",
+          "Faculty"
+        ],
+        [
+          "Mrs. V. Abirami",
+          "Faculty"
+        ],
+        [
+          "Mr. N. Venkatesan",
+          "Faculty"
+        ],
+        [
+          "Ms. P. Sowundharya",
+          "Faculty"
+        ],
+        [
+          "Mr. P. Madhesh",
+          "Faculty"
+        ],
+        [
+          "A. Arulmozhi",
+          "Faculty"
+        ],
+        [
+          "M Divya",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Computer Science and Engineering (B.E.)",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/be-cse.pdf",
+      "members": [
+        [
+          "Priyanga V",
+          "Faculty"
+        ],
+        [
+          "Sofia Mary V",
+          "Faculty"
+        ],
+        [
+          "Deepa S",
+          "Faculty"
+        ],
+        [
+          "Kapil Das P",
+          "Faculty"
+        ],
+        [
+          "Vidhya R",
+          "Faculty"
+        ],
+        [
+          "Angel Keruba S",
+          "Faculty"
+        ],
+        [
+          "Keerthana G",
+          "Faculty"
+        ],
+        [
+          "Monika G",
+          "Faculty"
+        ],
+        [
+          "Gayathiri G",
+          "Faculty"
+        ],
+        [
+          "K Venkatesh",
+          "Faculty"
+        ],
+        [
+          "S. Gowtham",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Electronics and Communication Engineering",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/electronics-communication.pdf",
+      "members": [
+        [
+          "Mrs. N. Nanthini",
+          "Faculty"
+        ],
+        [
+          "Mr. C. Vinothkumar",
+          "Faculty"
+        ],
+        [
+          "Mrs. V. Arthi",
+          "Faculty"
+        ],
+        [
+          "R. Vasuki",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Electrical and Electronics Engineering",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/electrical-electronics.pdf",
+      "members": [
+        [
+          "Mr. V. Venkatesan",
+          "Faculty"
+        ],
+        [
+          "Mr. M. K. Mathesh",
+          "Faculty"
+        ],
+        [
+          "Mr. S. Manikandan",
+          "Faculty"
+        ],
+        [
+          "Mr. S. Arun",
+          "Faculty"
+        ],
+        [
+          "Mr. P. Parasuraman",
+          "Faculty"
+        ],
+        [
+          "Mr. A. Archana Devi",
+          "Faculty"
+        ],
+        [
+          "P. Prashanth",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Mechanical Engineering",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/mechanical-engineering2.pdf",
+      "members": [
+        [
+          "Dr. P. Marimuthu",
+          "Faculty"
+        ],
+        [
+          "Dr. M. Sakthivel",
+          "Faculty"
+        ],
+        [
+          "Dr. C. Senthilkumar",
+          "Faculty"
+        ],
+        [
+          "Dr. P. Gopi",
+          "Faculty"
+        ],
+        [
+          "Mr. S. Ramesh",
+          "Faculty"
+        ],
+        [
+          "Mr. M. S. Vijay Manikandan",
+          "Faculty"
+        ],
+        [
+          "Mrs. K. Manjudevi",
+          "Faculty"
+        ],
+        [
+          "Mr. K. Arivazhakan",
+          "Faculty"
+        ],
+        [
+          "K. Ramkumar",
+          "Faculty"
+        ],
+        [
+          "A. Akmal Basaha",
+          "Faculty"
+        ],
+        [
+          "Mr. S. Rameshkumar",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Science and Humanities",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/science-humanities.pdf",
+      "members": [
+        [
+          "C. Vidhya",
+          "Faculty"
+        ],
+        [
+          "Mrs. Abirami T",
+          "Faculty"
+        ],
+        [
+          "Mrs. Lakshmi N",
+          "Faculty"
+        ],
+        [
+          "Mrs. Roshini Priya",
+          "Faculty"
+        ],
+        [
+          "Mrs. Gayathri C",
+          "Faculty"
+        ],
+        [
+          "Mrs. Kalaimani S",
+          "Faculty"
+        ],
+        [
+          "Mrs. Mythili M",
+          "Faculty"
+        ],
+        [
+          "Mrs. Deepa",
+          "Faculty"
+        ],
+        [
+          "Dr. Senthil Nayagi",
+          "Faculty"
+        ],
+        [
+          "Dr. P. Agalya",
+          "Faculty"
+        ],
+        [
+          "Dr. R. Parkavi",
+          "Faculty"
+        ],
+        [
+          "Dr. G. Divya",
+          "Faculty"
+        ],
+        [
+          "Dr. M. Suresh",
+          "Faculty"
+        ],
+        [
+          "Dr. S. Elakkiya",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Computer Science and Engineering (M.E.)",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/me-cse.pdf",
+      "members": [
+        [
+          "Kanaga A",
+          "Faculty"
+        ],
+        [
+          "Premkumar J",
+          "Faculty"
+        ],
+        [
+          "Venisha S",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Structural Engineering",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/me-structural-engineering.pdf",
+      "members": [
+        [
+          "Dr. G. Senthil Kumar",
+          "Faculty"
+        ],
+        [
+          "Mr. K. Manickam",
+          "Faculty"
+        ],
+        [
+          "Mrs. S. Gayathri",
+          "Faculty"
+        ]
+      ]
+    },
+    {
+      "team": "Master of Business Administration",
+      "source": "https://www.shreenivasaengineeringcollege.org/faculty-list/pdf/mba1.pdf",
+      "members": [
+        [
+          "Mr. P. Vimalanathan",
+          "Faculty"
+        ],
+        [
+          "Mrs. P. Saranya",
+          "Faculty"
+        ],
+        [
+          "Mr. Aravind Mani",
+          "Faculty"
+        ],
+        [
+          "Mr. A. E. Shreepathi",
+          "Faculty"
+        ]
+      ]
+    }
+  ]
+}
